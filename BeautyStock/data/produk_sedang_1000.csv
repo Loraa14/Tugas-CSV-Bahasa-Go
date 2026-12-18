@@ -1,0 +1,1001 @@
+kode_produk,nama,kategori,harga,stok
+PRD00001,Ayu Shampoo Hair Care,Haircare,250000,147
+PRD00002,Lumi Compact Powder,Makeup,18000,201
+PRD00003,Radiant Mascara Waterproof,Makeup,150000,119
+PRD00004,Glow Sikat Pembersih Wajah,Tools,55000,231
+PRD00005,Radiant Shampoo Hair Care,Haircare,75000,195
+PRD00006,Soft Lip Cream Matte,Makeup,18000,32
+PRD00007,Lumi Mascara Waterproof,Makeup,32000,248
+PRD00008,Daily Mascara Waterproof,Makeup,55000,118
+PRD00009,Natura Sheet Mask,Skincare,45000,35
+PRD00010,Fresh Body Scrub,Bodycare,32000,237
+PRD00011,Daily Facial Wash Gentle,Skincare,135000,145
+PRD00012,Natura Shampoo Hair Care,Haircare,175000,80
+PRD00013,Pure Clay Mask,Skincare,210000,96
+PRD00014,Natura Facial Wash Gentle,Skincare,32000,192
+PRD00015,Bella Body Scrub,Bodycare,135000,5
+PRD00016,Glow Sikat Pembersih Wajah,Tools,89000,185
+PRD00017,Fresh Sikat Pembersih Wajah,Tools,18000,182
+PRD00018,Soft Compact Powder,Makeup,135000,157
+PRD00019,Glow Sunscreen SPF 50,Skincare,150000,240
+PRD00020,Lumi Sheet Mask,Skincare,150000,184
+PRD00021,"Serum, Vitamin C Brightening",Bodycare,250000,200
+PRD00022,Ayu Compact Powder,Makeup,32000,95
+PRD00023,Fresh Makeup Remover,Makeup,135000,15
+PRD00024,Natura Hair Serum,Haircare,150000,65
+PRD00025,Radiant Sikat Pembersih Wajah,Tools,65000,232
+PRD00026,Radiant Foundation Natural,Makeup,18000,154
+PRD00027,Soft Sikat Pembersih Wajah,Tools,65000,112
+PRD00002,Kode Duplikat Kedua,Makeup,85000,6
+PRD00029,Soft Foundation Natural,Makeup,25000,14
+PRD00030,Bella Shampoo Hair Care,Haircare,25000,218
+PRD00031,Fresh Serum Vitamin C,Skincare,18000,239
+PRD00032,Bella Mascara Waterproof,Makeup,25000,121
+PRD00033,Daily Micellar Water,Skincare,65000,163
+PRD00034,Pure Sikat Pembersih Wajah,Tools,65000,236
+PRD00035,Fresh Shampoo Hair Care,Haircare,250000,186
+PRD00001,Kode Duplikat,Skincare,75000,4
+PRD00037,Daily Conditioner Repair,Haircare,25000,14
+PRD00038,Bella Toner Hydrating,Skincare,75000,216
+PRD00039,Natura Sheet Mask,Skincare,89000,158
+PRD00040,Bella Compact Powder,Makeup,210000,234
+PRD00041,Daily Conditioner Repair,Haircare,45000,77
+PRD00042,Bella Clay Mask,Skincare,45000,25
+BAD100008,Stok Desimal,Makeup,50000,2.5
+PRD00044,Radiant Makeup Remover,Makeup,75000,43
+PRD00045,Lumi Sunscreen SPF 50,Skincare,32000,13
+PRD00046,Bella Serum Vitamin C,Skincare,89000,17
+PRD00047,Radiant Makeup Remover,Makeup,135000,204
+PRD00048,Pure Hair Serum,Haircare,110000,115
+PRD00049,Lumi Sponge Makeup,Tools,135000,31
+PRD00050,Pure Hand Cream,Bodycare,45000,112
+PRD00051,Soft Body Lotion,Bodycare,250000,219
+PRD00052,Daily Sheet Mask,Skincare,175000,104
+PRD00053,Bella Makeup Remover,Makeup,75000,101
+PRD00054,Fresh Sheet Mask,Skincare,32000,209
+PRD00055,Fresh Clay Mask,Skincare,175000,8
+PRD00056,Fresh Clay Mask,Skincare,32000,185
+PRD00057,Fresh Compact Powder,Makeup,65000,178
+PRD00058,Soft Sunscreen SPF 50,Skincare,150000,96
+PRD00059,Lumi Sheet Mask,Skincare,18000,240
+PRD00060,Lumi Hair Serum,Haircare,110000,230
+PRD00061,Bella Sheet Mask,Skincare,150000,103
+PRD00062,Soft Serum Vitamin C,Skincare,65000,234
+PRD00063,Glow Body Lotion,Bodycare,75000,250
+PRD00064,Radiant Micellar Water,Skincare,150000,142
+PRD00065,Natura Toner Hydrating,Skincare,55000,69
+PRD00066,Ayu Body Lotion,Bodycare,65000,120
+PRD00067,Daily Blush On Powder,Makeup,32000,50
+PRD00068,Radiant Blush On Powder,Makeup,110000,198
+PRD00069,Ayu Body Lotion,Bodycare,25000,173
+PRD00070,Lumi Mascara Waterproof,Makeup,75000,198
+PRD00071,Daily Serum Vitamin C,Skincare,18000,37
+PRD00072,Lumi Sponge Makeup,Tools,210000,242
+PRD00073,Ayu Lip Balm,Makeup,135000,176
+PRD00074,Bella Hand Cream,Bodycare,55000,189
+PRD00075,Natura Makeup Remover,Makeup,65000,92
+PRD00076,Glow Sikat Pembersih Wajah,Tools,210000,204
+PRD00077,Natura Lip Cream Matte,Makeup,75000,203
+PRD00078,Lumi Sponge Makeup,Tools,32000,107
+PRD00079,Glow Body Lotion,Bodycare,32000,74
+PRD00080,Fresh Clay Mask,Skincare,25000,124
+PRD00081,Lumi Lip Balm,Makeup,75000,36
+PRD00082,Glow Blush On Powder,Makeup,32000,206
+PRD00083,Lumi Lip Balm,Makeup,89000,128
+PRD00084,Radiant Micellar Water,Skincare,55000,229
+BAD100007,Stok Negatif,Haircare,35000,-3
+PRD00086,Fresh Clay Mask,Skincare,150000,205
+PRD00087,Soft Hair Serum,Haircare,89000,43
+PRD00088,Natura Sikat Pembersih Wajah,Tools,65000,103
+PRD00089,Daily Facial Wash Gentle,Skincare,89000,87
+PRD00090,Fresh Hand Cream,Bodycare,175000,58
+PRD00091,Daily Hair Serum,Haircare,175000,105
+PRD00092,Daily Micellar Water,Skincare,45000,101
+PRD00093,Ayu Foundation Natural,Makeup,135000,214
+PRD00094,Bella Foundation Natural,Makeup,75000,192
+PRD00095,Glow Body Scrub,Bodycare,89000,33
+PRD00096,Lumi Lip Cream Matte,Makeup,150000,123
+PRD00097,Radiant Body Scrub,Bodycare,210000,109
+PRD00098,Soft Toner Hydrating,Skincare,65000,185
+PRD00099,Ayu Compact Powder,Makeup,55000,125
+PRD00100,Fresh Serum Vitamin C,Skincare,210000,140
+PRD00101,Glow Facial Wash Gentle,Skincare,55000,187
+PRD00102,Soft Micellar Water,Skincare,135000,120
+PRD00103,Bella Facial Wash Gentle,Skincare,150000,58
+PRD00104,Daily Sponge Makeup,Tools,150000,42
+PRD00105,Bella Body Scrub,Bodycare,110000,216
+PRD00106,Fresh Serum Vitamin C,Skincare,18000,181
+PRD00107,Daily Conditioner Repair,Haircare,45000,47
+PRD00108,Radiant Sunscreen SPF 50,Skincare,75000,216
+PRD00109,Natura Compact Powder,Makeup,250000,167
+PRD00110,Radiant Hair Serum,Haircare,75000,78
+PRD00111,Fresh Conditioner Repair,Haircare,135000,49
+PRD00112,Pure Sikat Pembersih Wajah,Tools,110000,13
+PRD00113,Soft Shampoo Hair Care,Haircare,25000,12
+PRD00114,Soft Sponge Makeup,Tools,65000,64
+PRD00115,Daily Lip Balm,Makeup,25000,70
+PRD00116,Daily Clay Mask,Skincare,65000,60
+PRD00117,Pure Clay Mask,Skincare,45000,219
+PRD00118,Radiant Body Scrub,Bodycare,75000,51
+PRD00119,Fresh Foundation Natural,Makeup,55000,226
+PRD00120,Daily Sunscreen SPF 50,Skincare,89000,127
+PRD00121,Daily Hair Serum,Haircare,18000,207
+PRD00122,Radiant Serum Vitamin C,Skincare,75000,202
+PRD00123,Glow Hair Serum,Haircare,55000,23
+PRD00124,Pure Serum Vitamin C,Skincare,65000,242
+PRD00125,Glow Shampoo Hair Care,Haircare,110000,19
+PRD00126,Natura Mascara Waterproof,Makeup,32000,185
+PRD00127,Daily Sunscreen SPF 50,Skincare,55000,160
+PRD00128,Daily Foundation Natural,Makeup,75000,243
+PRD00129,Daily Eyeshadow Palette,Makeup,175000,180
+PRD00130,Bella Hand Cream,Bodycare,175000,28
+PRD00131,Bella Moisturizer Ceramide,Skincare,18000,48
+PRD00132,Fresh Mascara Waterproof,Makeup,250000,158
+PRD00133,Ayu Micellar Water,Skincare,65000,36
+PRD00134,Fresh Toner Hydrating,Skincare,250000,211
+PRD00135,Daily Sunscreen SPF 50,Skincare,25000,117
+PRD00136,Ayu Makeup Remover,Makeup,110000,42
+PRD00137,Pure Micellar Water,Skincare,210000,157
+PRD00138,Fresh Foundation Natural,Makeup,75000,164
+PRD00139,Pure Eyeshadow Palette,Makeup,150000,203
+PRD00140,Soft Conditioner Repair,Haircare,210000,238
+PRD00141,Radiant Moisturizer Ceramide,Skincare,32000,193
+PRD00142,Ayu Sheet Mask,Skincare,250000,159
+PRD00143,Glow Body Lotion,Bodycare,25000,195
+PRD00144,Daily Toner Hydrating,Skincare,18000,75
+PRD00145,Daily Clay Mask,Skincare,18000,138
+PRD00146,Lumi Sheet Mask,Skincare,45000,246
+PRD00147,Radiant Moisturizer Ceramide,Skincare,110000,203
+PRD00148,Bella Hair Serum,Haircare,45000,212
+PRD00149,Ayu Lip Cream Matte,Makeup,135000,243
+PRD00150,Daily Body Lotion,Bodycare,210000,117
+PRD00151,Fresh Moisturizer Ceramide,Skincare,18000,206
+PRD00152,Ayu Sikat Pembersih Wajah,Tools,210000,171
+PRD00153,Daily Conditioner Repair,Haircare,32000,183
+PRD00154,Bella Shampoo Hair Care,Haircare,135000,242
+PRD00155,Ayu Hand Cream,Bodycare,18000,191
+PRD00156,Pure Eyeshadow Palette,Makeup,110000,30
+PRD00157,Lumi Moisturizer Ceramide,Skincare,25000,105
+PRD00158,Lumi Compact Powder,Makeup,210000,41
+PRD00159,Ayu Hand Cream,Bodycare,55000,21
+PRD00160,Daily Compact Powder,Makeup,25000,239
+PRD00161,Ayu Clay Mask,Skincare,55000,104
+PRD00162,Soft Body Scrub,Bodycare,250000,63
+PRD00163,Bella Hand Cream,Bodycare,250000,93
+PRD00164,Fresh Eyeshadow Palette,Makeup,135000,104
+PRD00165,Ayu Hand Cream,Bodycare,45000,190
+PRD00166,Glow Sunscreen SPF 50,Skincare,32000,200
+PRD00167,Radiant Blush On Powder,Makeup,150000,105
+PRD00168,Natura Moisturizer Ceramide,Skincare,32000,177
+PRD00169,Ayu Lip Balm,Makeup,75000,145
+PRD00170,Fresh Conditioner Repair,Haircare,175000,171
+PRD00171,Fresh Compact Powder,Makeup,32000,213
+PRD00172,Bella Body Lotion,Bodycare,55000,133
+PRD00173,Bella Moisturizer Ceramide,Skincare,210000,178
+PRD00174,Radiant Foundation Natural,Makeup,135000,205
+PRD00175,Glow Lip Cream Matte,Makeup,89000,156
+PRD00176,Soft Moisturizer Ceramide,Skincare,135000,215
+PRD00177,Pure Sponge Makeup,Tools,150000,139
+PRD00178,Natura Hand Cream,Bodycare,110000,24
+PRD00179,Radiant Body Scrub,Bodycare,55000,212
+PRD00180,Glow Toner Hydrating,Skincare,210000,50
+PRD00181,Soft Sunscreen SPF 50,Skincare,45000,174
+PRD00182,Natura Foundation Natural,Makeup,110000,43
+PRD00183,Ayu Body Lotion,Bodycare,210000,88
+PRD00184,Fresh Toner Hydrating,Skincare,135000,207
+PRD00185,Ayu Sponge Makeup,Tools,110000,150
+PRD00186,Bella Sheet Mask,Skincare,150000,92
+PRD00187,Bella Micellar Water,Skincare,75000,236
+PRD00188,Soft Hand Cream,Bodycare,150000,183
+PRD00189,Glow Moisturizer Ceramide,Skincare,210000,204
+PRD00190,Radiant Serum Vitamin C,Skincare,65000,36
+PRD00191,Soft Facial Wash Gentle,Skincare,250000,44
+PRD00192,Glow Body Lotion,Bodycare,89000,192
+PRD00193,Bella Serum Vitamin C,Skincare,135000,219
+PRD00194,Bella Shampoo Hair Care,Haircare,55000,174
+PRD00195,Daily Makeup Remover,Makeup,89000,75
+PRD00196,Radiant Compact Powder,Makeup,250000,224
+PRD00197,Soft Body Lotion,Bodycare,75000,202
+PRD00198,Bella Sheet Mask,Skincare,45000,194
+PRD00199,Natura Compact Powder,Makeup,18000,215
+PRD00200,Lumi Sheet Mask,Skincare,250000,23
+PRD00201,Fresh Sheet Mask,Skincare,25000,70
+PRD00202,Pure Blush On Powder,Makeup,45000,104
+PRD00203,Fresh Lip Cream Matte,Makeup,75000,99
+PRD00204,Soft Hand Cream,Bodycare,89000,131
+PRD00205,Radiant Sunscreen SPF 50,Skincare,32000,221
+PRD00206,Natura Blush On Powder,Makeup,75000,160
+PRD00207,Natura Makeup Remover,Makeup,65000,188
+PRD00208,Soft Lip Balm,Makeup,55000,243
+PRD00209,Glow Eyeshadow Palette,Makeup,89000,57
+PRD00210,Daily Sikat Pembersih Wajah,Tools,110000,128
+PRD00211,Lumi Facial Wash Gentle,Skincare,32000,187
+PRD00212,Fresh Eyeshadow Palette,Makeup,75000,198
+PRD00213,Natura Clay Mask,Skincare,89000,3
+PRD00214,Natura Toner Hydrating,Skincare,32000,196
+PRD00215,Glow Sikat Pembersih Wajah,Tools,18000,238
+PRD00216,Natura Serum Vitamin C,Skincare,110000,101
+PRD00217,Bella Sikat Pembersih Wajah,Tools,135000,175
+PRD00218,Radiant Lip Balm,Makeup,150000,60
+PRD00219,Ayu Hair Serum,Haircare,135000,138
+PRD00220,Radiant Mascara Waterproof,Makeup,65000,245
+PRD00221,Soft Lip Balm,Makeup,150000,123
+PRD00222,Lumi Conditioner Repair,Haircare,89000,65
+PRD00223,Glow Sponge Makeup,Tools,110000,247
+PRD00224,Bella Lip Balm,Makeup,135000,126
+PRD00225,Glow Eyeshadow Palette,Makeup,150000,206
+PRD00226,Bella Moisturizer Ceramide,Skincare,55000,0
+PRD00227,Fresh Mascara Waterproof,Makeup,75000,211
+PRD00228,Lumi Sunscreen SPF 50,Skincare,89000,77
+PRD00229,Fresh Toner Hydrating,Skincare,45000,209
+PRD00230,Ayu Shampoo Hair Care,Haircare,89000,157
+PRD00231,Lumi Moisturizer Ceramide,Skincare,110000,80
+PRD00232,Ayu Sunscreen SPF 50,Skincare,210000,185
+PRD00233,Daily Facial Wash Gentle,Skincare,75000,36
+PRD00234,Ayu Body Scrub,Bodycare,150000,4
+PRD00235,Bella Serum Vitamin C,Skincare,150000,59
+PRD00236,Fresh Lip Balm,Makeup,150000,206
+PRD00237,Pure Blush On Powder,Makeup,75000,218
+PRD00238,Radiant Mascara Waterproof,Makeup,89000,192
+PRD00239,Bella Blush On Powder,Makeup,65000,10
+PRD00240,Pure Clay Mask,Skincare,250000,200
+PRD00241,Ayu Sunscreen SPF 50,Skincare,18000,34
+PRD00242,Radiant Mascara Waterproof,Makeup,32000,157
+PRD00243,Ayu Body Lotion,Bodycare,32000,58
+PRD00244,Fresh Sheet Mask,Skincare,210000,155
+PRD00245,Soft Blush On Powder,Makeup,18000,39
+PRD00246,Radiant Conditioner Repair,Haircare,89000,41
+PRD00247,Soft Facial Wash Gentle,Skincare,32000,128
+PRD00248,Daily Body Lotion,Bodycare,18000,98
+PRD00249,Bella Hair Serum,Haircare,250000,210
+PRD00250,Glow Conditioner Repair,Haircare,135000,155
+PRD00251,Pure Moisturizer Ceramide,Skincare,250000,181
+PRD00252,Fresh Sunscreen SPF 50,Skincare,18000,78
+PRD00253,Daily Lip Balm,Makeup,250000,132
+PRD00254,Soft Sunscreen SPF 50,Skincare,135000,42
+PRD00255,Ayu Hair Serum,Haircare,55000,215
+PRD00256,Daily Conditioner Repair,Haircare,110000,79
+PRD00257,Pure Makeup Remover,Makeup,45000,14
+PRD00258,Lumi Blush On Powder,Makeup,150000,68
+PRD00259,Glow Clay Mask,Skincare,250000,25
+PRD00260,Soft Blush On Powder,Makeup,110000,71
+PRD00261,Natura Conditioner Repair,Haircare,210000,113
+PRD00262,Daily Serum Vitamin C,Skincare,150000,103
+PRD00263,Radiant Sponge Makeup,Tools,25000,60
+PRD00264,Lumi Body Lotion,Bodycare,25000,157
+PRD00265,Daily Body Lotion,Bodycare,75000,31
+PRD00266,Pure Serum Vitamin C,Skincare,210000,195
+PRD00267,Bella Lip Balm,Makeup,175000,112
+PRD00268,Lumi Hair Serum,Haircare,65000,140
+PRD00269,Glow Lip Balm,Makeup,25000,197
+PRD00270,Radiant Lip Cream Matte,Makeup,135000,223
+PRD00271,Radiant Sheet Mask,Skincare,110000,114
+PRD00272,Glow Sunscreen SPF 50,Skincare,75000,248
+PRD00273,Glow Conditioner Repair,Haircare,18000,146
+PRD00274,Fresh Body Lotion,Bodycare,32000,7
+PRD00275,Soft Mascara Waterproof,Makeup,18000,6
+PRD00276,Radiant Blush On Powder,Makeup,135000,139
+PRD00277,Natura Compact Powder,Makeup,65000,50
+PRD00278,Bella Hand Cream,Bodycare,210000,159
+PRD00279,Radiant Moisturizer Ceramide,Skincare,55000,240
+PRD00280,Glow Toner Hydrating,Skincare,55000,156
+PRD00281,Daily Foundation Natural,Makeup,250000,148
+PRD00282,Lumi Body Lotion,Bodycare,18000,64
+PRD00283,Pure Moisturizer Ceramide,Skincare,89000,6
+PRD00284,Daily Foundation Natural,Makeup,250000,239
+PRD00285,Glow Eyeshadow Palette,Makeup,210000,187
+PRD00286,Radiant Sunscreen SPF 50,Skincare,55000,215
+PRD00287,Lumi Sheet Mask,Skincare,45000,214
+PRD00288,Ayu Clay Mask,Skincare,18000,79
+PRD00289,Daily Conditioner Repair,Haircare,45000,149
+PRD00290,Pure Hand Cream,Bodycare,110000,227
+PRD00291,Natura Facial Wash Gentle,Skincare,75000,224
+PRD00292,Natura Conditioner Repair,Haircare,65000,205
+PRD00293,Daily Clay Mask,Skincare,250000,29
+PRD00294,Lumi Moisturizer Ceramide,Skincare,89000,11
+PRD00295,Lumi Lip Balm,Makeup,250000,82
+PRD00296,Soft Sheet Mask,Skincare,65000,111
+PRD00297,Daily Moisturizer Ceramide,Skincare,18000,151
+PRD00298,Bella Mascara Waterproof,Makeup,45000,98
+PRD00299,Soft Compact Powder,Makeup,250000,189
+PRD00300,Daily Hair Serum,Haircare,150000,123
+PRD00301,Natura Shampoo Hair Care,Haircare,18000,174
+BAD100006,Harga Negatif,Bodycare,-15000,7
+PRD00303,Fresh Eyeshadow Palette,Makeup,45000,237
+PRD00304,Glow Moisturizer Ceramide,Skincare,110000,22
+PRD00305,Radiant Eyeshadow Palette,Makeup,32000,67
+PRD00306,Daily Mascara Waterproof,Makeup,32000,19
+PRD00307,Daily Toner Hydrating,Skincare,135000,95
+PRD00308,Fresh Eyeshadow Palette,Makeup,75000,156
+PRD00309,Bella Lip Balm,Makeup,110000,135
+PRD00310,Pure Eyeshadow Palette,Makeup,110000,189
+PRD00311,Natura Sikat Pembersih Wajah,Tools,210000,183
+PRD00312,Bella Mascara Waterproof,Makeup,175000,137
+PRD00313,Natura Makeup Remover,Makeup,18000,185
+PRD00314,Daily Hair Serum,Haircare,55000,105
+PRD00315,Daily Body Scrub,Bodycare,25000,184
+PRD00316,Bella Lip Cream Matte,Makeup,135000,57
+PRD00317,Soft Body Scrub,Bodycare,150000,244
+PRD00318,Daily Sikat Pembersih Wajah,Tools,250000,14
+PRD00319,Ayu Clay Mask,Skincare,89000,18
+PRD00320,Natura Serum Vitamin C,Skincare,150000,205
+PRD00321,Lumi Micellar Water,Skincare,55000,144
+PRD00322,Pure Body Lotion,Bodycare,175000,119
+PRD00323,Radiant Eyeshadow Palette,Makeup,175000,139
+PRD00324,Lumi Compact Powder,Makeup,150000,69
+PRD00325,Pure Clay Mask,Skincare,45000,44
+PRD00326,Pure Compact Powder,Makeup,210000,104
+PRD00327,Radiant Sponge Makeup,Tools,25000,24
+PRD00328,Daily Facial Wash Gentle,Skincare,65000,237
+PRD00329,Bella Lip Cream Matte,Makeup,250000,86
+PRD00330,Soft Sikat Pembersih Wajah,Tools,250000,180
+PRD00331,Daily Blush On Powder,Makeup,18000,116
+PRD00332,Bella Compact Powder,Makeup,150000,51
+PRD00333,Glow Toner Hydrating,Skincare,135000,17
+PRD00334,Soft Sponge Makeup,Tools,65000,119
+PRD00335,Glow Shampoo Hair Care,Haircare,45000,177
+PRD00336,Ayu Toner Hydrating,Skincare,65000,210
+PRD00337,Lumi Sheet Mask,Skincare,75000,170
+PRD00338,Bella Clay Mask,Skincare,110000,28
+PRD00339,Lumi Clay Mask,Skincare,89000,0
+PRD00340,Daily Sponge Makeup,Tools,110000,149
+PRD00341,Natura Lip Cream Matte,Makeup,65000,94
+PRD00342,Daily Sheet Mask,Skincare,65000,236
+PRD00343,Pure Makeup Remover,Makeup,18000,44
+PRD00344,Pure Moisturizer Ceramide,Skincare,25000,156
+PRD00345,Fresh Sikat Pembersih Wajah,Tools,150000,158
+PRD00346,Natura Sheet Mask,Skincare,25000,13
+PRD00347,Fresh Shampoo Hair Care,Haircare,45000,162
+PRD00348,Natura Sikat Pembersih Wajah,Tools,32000,188
+PRD00349,Daily Sikat Pembersih Wajah,Tools,25000,78
+PRD00350,Glow Lip Balm,Makeup,210000,129
+PRD00351,Glow Shampoo Hair Care,Haircare,110000,114
+PRD00352,Pure Sheet Mask,Skincare,135000,121
+PRD00353,Radiant Serum Vitamin C,Skincare,150000,21
+PRD00354,Natura Mascara Waterproof,Makeup,250000,121
+PRD00355,Natura Compact Powder,Makeup,150000,60
+PRD00356,Fresh Sheet Mask,Skincare,55000,185
+PRD00357,Fresh Lip Balm,Makeup,89000,247
+PRD00358,Fresh Hair Serum,Haircare,18000,80
+PRD00359,Fresh Sunscreen SPF 50,Skincare,75000,121
+PRD00360,Radiant Makeup Remover,Makeup,45000,246
+PRD00361,Lumi Shampoo Hair Care,Haircare,45000,9
+PRD00362,Radiant Hand Cream,Bodycare,175000,44
+PRD00363,Lumi Conditioner Repair,Haircare,175000,40
+PRD00364,Radiant Lip Cream Matte,Makeup,25000,82
+PRD00365,Ayu Sikat Pembersih Wajah,Tools,135000,34
+PRD00366,Glow Sikat Pembersih Wajah,Tools,175000,36
+PRD00367,Soft Hand Cream,Bodycare,150000,134
+PRD00368,Glow Hand Cream,Bodycare,135000,105
+PRD00369,Ayu Moisturizer Ceramide,Skincare,18000,193
+PRD00370,Bella Eyeshadow Palette,Makeup,65000,38
+BAD100005,Harga Nol,Skincare,0,10
+PRD00372,Natura Hand Cream,Bodycare,135000,79
+PRD00373,Radiant Lip Balm,Makeup,75000,203
+PRD00374,Radiant Makeup Remover,Makeup,135000,136
+PRD00375,Ayu Blush On Powder,Makeup,150000,5
+PRD00376,Soft Lip Balm,Makeup,135000,183
+PRD00377,Fresh Foundation Natural,Makeup,32000,239
+PRD00378,Glow Blush On Powder,Makeup,135000,17
+PRD00379,Pure Facial Wash Gentle,Skincare,25000,204
+PRD00380,Fresh Clay Mask,Skincare,65000,124
+PRD00381,Natura Sunscreen SPF 50,Skincare,45000,33
+PRD00382,Radiant Hand Cream,Bodycare,250000,99
+PRD00383,Lumi Hand Cream,Bodycare,89000,149
+PRD00384,Fresh Moisturizer Ceramide,Skincare,45000,60
+PRD00385,Glow Sheet Mask,Skincare,110000,111
+PRD00386,Fresh Micellar Water,Skincare,250000,55
+PRD00387,Ayu Body Scrub,Bodycare,150000,1
+PRD00388,Pure Moisturizer Ceramide,Skincare,135000,51
+PRD00389,Natura Sheet Mask,Skincare,150000,35
+PRD00390,Lumi Lip Cream Matte,Makeup,150000,54
+PRD00391,Pure Mascara Waterproof,Makeup,75000,103
+PRD00392,Glow Toner Hydrating,Skincare,45000,26
+PRD00393,Radiant Shampoo Hair Care,Haircare,135000,115
+PRD00394,Natura Compact Powder,Makeup,18000,248
+PRD00395,Glow Foundation Natural,Makeup,89000,48
+PRD00396,Bella Shampoo Hair Care,Haircare,135000,96
+PRD00397,Ayu Makeup Remover,Makeup,18000,117
+PRD00398,Glow Shampoo Hair Care,Haircare,250000,92
+PRD00399,Lumi Clay Mask,Skincare,75000,242
+PRD00400,Natura Facial Wash Gentle,Skincare,135000,114
+PRD00401,Daily Body Lotion,Bodycare,135000,93
+PRD00402,Radiant Serum Vitamin C,Skincare,89000,198
+PRD00403,Ayu Makeup Remover,Makeup,250000,62
+PRD00404,Ayu Shampoo Hair Care,Haircare,250000,148
+PRD00405,Natura Lip Balm,Makeup,25000,3
+PRD00406,Fresh Hand Cream,Bodycare,25000,217
+PRD00407,Pure Micellar Water,Skincare,55000,140
+PRD00408,Natura Body Lotion,Bodycare,150000,120
+PRD00409,Daily Mascara Waterproof,Makeup,210000,126
+PRD00410,Natura Lip Cream Matte,Makeup,89000,57
+PRD00411,Lumi Body Lotion,Bodycare,110000,185
+PRD00412,Ayu Serum Vitamin C,Skincare,65000,223
+PRD00413,Lumi Sikat Pembersih Wajah,Tools,18000,19
+PRD00414,Pure Lip Cream Matte,Makeup,110000,153
+PRD00415,Ayu Lip Balm,Makeup,18000,235
+PRD00416,Glow Lip Cream Matte,Makeup,175000,108
+PRD00417,Ayu Lip Balm,Makeup,45000,81
+PRD00418,Soft Lip Cream Matte,Makeup,110000,118
+PRD00419,Radiant Sunscreen SPF 50,Skincare,110000,74
+PRD00420,Soft Body Lotion,Bodycare,55000,112
+PRD00421,Fresh Sunscreen SPF 50,Skincare,110000,4
+PRD00422,Pure Hand Cream,Bodycare,210000,78
+PRD00423,Lumi Mascara Waterproof,Makeup,89000,137
+PRD00424,Lumi Mascara Waterproof,Makeup,55000,156
+PRD00425,Ayu Clay Mask,Skincare,25000,165
+PRD00426,Ayu Body Lotion,Bodycare,210000,223
+PRD00427,Radiant Eyeshadow Palette,Makeup,32000,198
+PRD00428,Bella Serum Vitamin C,Skincare,135000,239
+PRD00429,Soft Body Scrub,Bodycare,25000,67
+PRD00430,Natura Sheet Mask,Skincare,65000,204
+PRD00431,Lumi Blush On Powder,Makeup,32000,103
+PRD00432,Radiant Hand Cream,Bodycare,135000,202
+PRD00433,Fresh Shampoo Hair Care,Haircare,150000,217
+PRD00434,Bella Sponge Makeup,Tools,25000,208
+PRD00435,Radiant Sunscreen SPF 50,Skincare,25000,121
+PRD00436,Fresh Sheet Mask,Skincare,18000,135
+PRD00437,Fresh Clay Mask,Skincare,75000,164
+PRD00438,Daily Serum Vitamin C,Skincare,210000,192
+PRD00439,Lumi Blush On Powder,Makeup,135000,172
+PRD00440,Pure Body Lotion,Bodycare,65000,225
+PRD00441,Bella Compact Powder,Makeup,210000,8
+PRD00442,Natura Clay Mask,Skincare,175000,244
+PRD00443,Pure Body Lotion,Bodycare,25000,167
+PRD00444,Bella Body Scrub,Bodycare,25000,130
+PRD00445,Soft Lip Cream Matte,Makeup,45000,85
+PRD00446,Natura Hand Cream,Bodycare,45000,23
+PRD00447,Ayu Sikat Pembersih Wajah,Tools,250000,228
+PRD00448,Bella Sunscreen SPF 50,Skincare,250000,114
+PRD00449,Ayu Lip Balm,Makeup,65000,230
+PRD00450,Soft Body Scrub,Bodycare,55000,154
+PRD00451,Glow Body Lotion,Bodycare,32000,193
+PRD00452,Ayu Foundation Natural,Makeup,25000,115
+PRD00453,Glow Sheet Mask,Skincare,89000,7
+PRD00454,Fresh Conditioner Repair,Haircare,175000,231
+PRD00455,Fresh Clay Mask,Skincare,32000,169
+PRD00456,Soft Blush On Powder,Makeup,32000,242
+PRD00457,Ayu Compact Powder,Makeup,75000,27
+PRD00458,Lumi Toner Hydrating,Skincare,18000,82
+PRD00459,Pure Makeup Remover,Makeup,150000,211
+PRD00460,Pure Lip Cream Matte,Makeup,25000,76
+PRD00461,Pure Clay Mask,Skincare,55000,15
+PRD00462,Lumi Lip Cream Matte,Makeup,55000,191
+PRD00463,Radiant Sikat Pembersih Wajah,Tools,65000,177
+PRD00464,Glow Lip Cream Matte,Makeup,32000,187
+PRD00465,Fresh Toner Hydrating,Skincare,32000,88
+PRD00466,Lumi Eyeshadow Palette,Makeup,45000,249
+PRD00467,Lumi Hair Serum,Haircare,45000,190
+PRD00468,Lumi Moisturizer Ceramide,Skincare,75000,229
+PRD00469,Lumi Micellar Water,Skincare,110000,43
+PRD00470,Bella Hand Cream,Bodycare,55000,42
+PRD00471,Natura Facial Wash Gentle,Skincare,175000,44
+PRD00472,Daily Facial Wash Gentle,Skincare,75000,201
+PRD00473,Radiant Facial Wash Gentle,Skincare,25000,150
+PRD00474,Soft Shampoo Hair Care,Haircare,75000,87
+PRD00475,Pure Lip Cream Matte,Makeup,18000,211
+PRD00476,Daily Sikat Pembersih Wajah,Tools,89000,105
+PRD00477,Glow Micellar Water,Skincare,45000,190
+PRD00478,Fresh Sunscreen SPF 50,Skincare,55000,1
+PRD00479,Glow Compact Powder,Makeup,18000,68
+PRD00480,Radiant Conditioner Repair,Haircare,210000,51
+PRD00481,Ayu Clay Mask,Skincare,45000,196
+PRD00482,Lumi Sheet Mask,Skincare,45000,176
+PRD00483,Glow Blush On Powder,Makeup,210000,149
+PRD00484,Pure Moisturizer Ceramide,Skincare,55000,110
+PRD00485,Radiant Clay Mask,Skincare,150000,49
+PRD00486,Glow Hair Serum,Haircare,75000,225
+PRD00487,Glow Body Scrub,Bodycare,45000,86
+PRD00488,Daily Mascara Waterproof,Makeup,135000,233
+PRD00489,Soft Facial Wash Gentle,Skincare,55000,102
+PRD00490,Lumi Body Lotion,Bodycare,110000,64
+PRD00491,Daily Mascara Waterproof,Makeup,18000,123
+PRD00492,Lumi Body Scrub,Bodycare,89000,250
+PRD00493,Fresh Blush On Powder,Makeup,210000,58
+PRD00494,Lumi Sponge Makeup,Tools,135000,11
+PRD00495,Glow Toner Hydrating,Skincare,25000,58
+PRD00496,Bella Sheet Mask,Skincare,55000,157
+PRD00497,Soft Mascara Waterproof,Makeup,65000,153
+PRD00498,Bella Makeup Remover,Makeup,110000,211
+PRD00499,Ayu Sponge Makeup,Tools,75000,211
+PRD00500,Natura Mascara Waterproof,Makeup,150000,155
+PRD00501,Fresh Shampoo Hair Care,Haircare,175000,111
+PRD00502,Radiant Conditioner Repair,Haircare,75000,0
+PRD00503,Ayu Sponge Makeup,Tools,55000,132
+PRD00504,Natura Hand Cream,Bodycare,25000,33
+PRD00505,Pure Mascara Waterproof,Makeup,175000,204
+PRD00506,Glow Hair Serum,Haircare,150000,65
+PRD00507,Radiant Facial Wash Gentle,Skincare,75000,57
+PRD00508,Radiant Hair Serum,Haircare,110000,133
+PRD00509,Glow Eyeshadow Palette,Makeup,32000,0
+PRD00510,Lumi Compact Powder,Makeup,135000,104
+PRD00511,Soft Hair Serum,Haircare,110000,81
+PRD00512,Pure Blush On Powder,Makeup,65000,55
+PRD00513,Bella Toner Hydrating,Skincare,18000,177
+PRD00514,Glow Sponge Makeup,Tools,110000,190
+PRD00515,Fresh Shampoo Hair Care,Haircare,135000,47
+PRD00516,Bella Eyeshadow Palette,Makeup,250000,248
+PRD00517,Pure Shampoo Hair Care,Haircare,25000,57
+PRD00518,Pure Serum Vitamin C,Skincare,65000,209
+PRD00519,Ayu Hand Cream,Bodycare,65000,25
+PRD00520,Soft Hair Serum,Haircare,135000,157
+PRD00521,Glow Body Scrub,Bodycare,110000,218
+PRD00522,Daily Hair Serum,Haircare,135000,62
+PRD00523,Pure Compact Powder,Makeup,175000,41
+PRD00524,Lumi Moisturizer Ceramide,Skincare,89000,133
+PRD00525,Soft Mascara Waterproof,Makeup,18000,65
+PRD00526,Natura Hair Serum,Haircare,250000,65
+PRD00527,Ayu Lip Cream Matte,Makeup,175000,151
+PRD00528,Soft Moisturizer Ceramide,Skincare,25000,21
+PRD00529,Lumi Body Scrub,Bodycare,175000,38
+PRD00530,Lumi Shampoo Hair Care,Haircare,89000,53
+PRD00531,Ayu Serum Vitamin C,Skincare,55000,24
+PRD00532,Daily Hair Serum,Haircare,210000,120
+PRD00533,Natura Conditioner Repair,Haircare,250000,101
+PRD00534,Lumi Hair Serum,Haircare,45000,7
+PRD00535,Lumi Mascara Waterproof,Makeup,45000,33
+PRD00536,Glow Moisturizer Ceramide,Skincare,110000,192
+PRD00537,Soft Body Lotion,Bodycare,135000,34
+PRD00538,Daily Hair Serum,Haircare,250000,78
+PRD00539,Pure Facial Wash Gentle,Skincare,150000,239
+PRD00540,Lumi Hair Serum,Haircare,55000,201
+PRD00541,Ayu Moisturizer Ceramide,Skincare,25000,227
+PRD00542,Fresh Toner Hydrating,Skincare,25000,108
+PRD00543,Natura Foundation Natural,Makeup,55000,168
+PRD00544,Fresh Makeup Remover,Makeup,75000,160
+PRD00545,Lumi Clay Mask,Skincare,55000,36
+PRD00546,Soft Toner Hydrating,Skincare,32000,134
+PRD00547,Natura Conditioner Repair,Haircare,210000,239
+PRD00548,Daily Sheet Mask,Skincare,45000,20
+PRD00549,Lumi Lip Cream Matte,Makeup,135000,88
+PRD00550,Bella Moisturizer Ceramide,Skincare,210000,232
+PRD00551,Ayu Sunscreen SPF 50,Skincare,175000,130
+PRD00552,Soft Toner Hydrating,Skincare,250000,134
+PRD00553,Ayu Shampoo Hair Care,Haircare,32000,116
+PRD00554,Lumi Sunscreen SPF 50,Skincare,89000,237
+PRD00555,Natura Blush On Powder,Makeup,75000,165
+PRD00556,Bella Compact Powder,Makeup,110000,233
+PRD00557,Soft Makeup Remover,Makeup,135000,176
+PRD00558,Daily Shampoo Hair Care,Haircare,250000,244
+PRD00559,Natura Hand Cream,Bodycare,65000,87
+PRD00560,Pure Hand Cream,Bodycare,135000,70
+PRD00561,Radiant Serum Vitamin C,Skincare,110000,67
+PRD00562,Soft Shampoo Hair Care,Haircare,89000,106
+PRD00563,Fresh Foundation Natural,Makeup,18000,226
+PRD00564,Glow Clay Mask,Skincare,45000,7
+PRD00565,Soft Clay Mask,Skincare,18000,58
+PRD00566,Glow Hair Serum,Haircare,65000,89
+PRD00567,Fresh Sikat Pembersih Wajah,Tools,175000,45
+PRD00568,Daily Sunscreen SPF 50,Skincare,18000,108
+PRD00569,Soft Foundation Natural,Makeup,135000,126
+PRD00570,Lumi Body Scrub,Bodycare,55000,57
+PRD00571,Ayu Moisturizer Ceramide,Skincare,32000,28
+PRD00572,Natura Lip Cream Matte,Makeup,150000,194
+PRD00573,Soft Makeup Remover,Makeup,55000,89
+PRD00574,Daily Eyeshadow Palette,Makeup,25000,28
+PRD00575,Soft Sunscreen SPF 50,Skincare,250000,12
+PRD00576,Fresh Sunscreen SPF 50,Skincare,110000,81
+PRD00577,Fresh Sheet Mask,Skincare,150000,82
+PRD00578,Glow Clay Mask,Skincare,135000,148
+PRD00579,Ayu Lip Cream Matte,Makeup,210000,122
+PRD00580,Soft Sikat Pembersih Wajah,Tools,135000,171
+PRD00581,Natura Micellar Water,Skincare,210000,178
+PRD00582,Fresh Toner Hydrating,Skincare,175000,145
+PRD00583,Glow Moisturizer Ceramide,Skincare,75000,196
+PRD00584,Pure Micellar Water,Skincare,250000,149
+PRD00585,Radiant Hair Serum,Haircare,210000,66
+PRD00586,Glow Sunscreen SPF 50,Skincare,89000,46
+PRD00587,Pure Toner Hydrating,Skincare,150000,58
+BAD100004,Harga Teks,Makeup,mahal,5
+PRD00589,Glow Foundation Natural,Makeup,175000,232
+PRD00590,Lumi Sikat Pembersih Wajah,Tools,89000,26
+PRD00591,Ayu Sponge Makeup,Tools,175000,158
+PRD00592,Fresh Clay Mask,Skincare,110000,126
+PRD00593,Lumi Compact Powder,Makeup,250000,169
+PRD00594,Bella Clay Mask,Skincare,135000,133
+PRD00595,Natura Lip Cream Matte,Makeup,175000,112
+PRD00596,Daily Mascara Waterproof,Makeup,18000,22
+PRD00597,Glow Shampoo Hair Care,Haircare,175000,124
+PRD00598,Glow Shampoo Hair Care,Haircare,210000,186
+PRD00599,Natura Facial Wash Gentle,Skincare,55000,20
+PRD00600,Soft Body Lotion,Bodycare,250000,167
+PRD00601,Ayu Eyeshadow Palette,Makeup,45000,148
+PRD00602,Pure Micellar Water,Skincare,250000,187
+PRD00603,Glow Compact Powder,Makeup,55000,36
+PRD00604,Radiant Facial Wash Gentle,Skincare,89000,113
+PRD00605,Radiant Conditioner Repair,Haircare,89000,228
+PRD00606,Lumi Shampoo Hair Care,Haircare,210000,201
+PRD00607,Bella Serum Vitamin C,Skincare,135000,21
+PRD00608,Bella Makeup Remover,Makeup,150000,168
+PRD00609,Radiant Shampoo Hair Care,Haircare,210000,40
+PRD00610,Bella Sunscreen SPF 50,Skincare,150000,3
+PRD00611,Pure Clay Mask,Skincare,150000,106
+PRD00612,Ayu Mascara Waterproof,Makeup,65000,19
+PRD00613,Soft Serum Vitamin C,Skincare,210000,50
+PRD00614,Radiant Micellar Water,Skincare,32000,82
+PRD00615,Radiant Compact Powder,Makeup,175000,125
+PRD00616,Pure Toner Hydrating,Skincare,210000,72
+PRD00617,Glow Body Lotion,Bodycare,210000,247
+PRD00618,Glow Moisturizer Ceramide,Skincare,89000,120
+PRD00619,Ayu Sunscreen SPF 50,Skincare,210000,241
+PRD00620,Radiant Clay Mask,Skincare,32000,182
+PRD00621,Pure Sponge Makeup,Tools,110000,197
+PRD00622,Glow Sunscreen SPF 50,Skincare,135000,226
+PRD00623,Fresh Mascara Waterproof,Makeup,55000,91
+PRD00624,Glow Facial Wash Gentle,Skincare,32000,227
+PRD00625,Radiant Toner Hydrating,Skincare,150000,179
+PRD00626,Fresh Sikat Pembersih Wajah,Tools,210000,242
+PRD00627,Radiant Mascara Waterproof,Makeup,210000,132
+PRD00628,Natura Lip Balm,Makeup,110000,241
+PRD00629,Ayu Sheet Mask,Skincare,25000,20
+PRD00630,Glow Micellar Water,Skincare,55000,183
+PRD00631,Daily Makeup Remover,Makeup,250000,105
+PRD00632,Ayu Sheet Mask,Skincare,110000,169
+PRD00633,Bella Body Scrub,Bodycare,250000,132
+PRD00634,Bella Blush On Powder,Makeup,150000,26
+PRD00635,Glow Hair Serum,Haircare,55000,78
+PRD00636,Pure Clay Mask,Skincare,18000,40
+PRD00637,Daily Makeup Remover,Makeup,65000,195
+PRD00638,Glow Micellar Water,Skincare,25000,244
+PRD00639,Daily Serum Vitamin C,Skincare,45000,8
+PRD00640,Radiant Foundation Natural,Makeup,55000,26
+PRD00641,Pure Micellar Water,Skincare,210000,192
+PRD00642,Glow Lip Balm,Makeup,25000,243
+PRD00643,Soft Toner Hydrating,Skincare,32000,105
+PRD00644,Bella Moisturizer Ceramide,Skincare,45000,130
+PRD00645,Fresh Body Scrub,Bodycare,135000,121
+PRD00646,Daily Lip Balm,Makeup,18000,8
+PRD00647,Lumi Sponge Makeup,Tools,25000,170
+PRD00648,Fresh Blush On Powder,Makeup,210000,153
+PRD00649,Lumi Moisturizer Ceramide,Skincare,32000,34
+PRD00650,Pure Shampoo Hair Care,Haircare,25000,187
+PRD00651,Radiant Hand Cream,Bodycare,32000,227
+PRD00652,Ayu Hair Serum,Haircare,250000,223
+PRD00653,Pure Mascara Waterproof,Makeup,89000,228
+PRD00654,Natura Compact Powder,Makeup,110000,52
+PRD00655,Bella Sikat Pembersih Wajah,Tools,175000,154
+PRD00656,Pure Sheet Mask,Skincare,45000,244
+PRD00657,Fresh Micellar Water,Skincare,18000,224
+PRD00658,Daily Hand Cream,Bodycare,75000,63
+PRD00659,Soft Hair Serum,Haircare,25000,201
+PRD00660,Ayu Shampoo Hair Care,Haircare,150000,97
+BAD100003,Produk Tanpa Kategori,,65000,8
+PRD00662,Lumi Sheet Mask,Skincare,210000,208
+PRD00663,Radiant Sponge Makeup,Tools,175000,146
+PRD00664,Fresh Micellar Water,Skincare,65000,154
+PRD00665,Soft Sikat Pembersih Wajah,Tools,18000,137
+PRD00666,Radiant Lip Cream Matte,Makeup,150000,235
+PRD00667,Lumi Hand Cream,Bodycare,55000,134
+PRD00668,Bella Blush On Powder,Makeup,75000,122
+PRD00669,Soft Makeup Remover,Makeup,75000,24
+PRD00670,Radiant Sponge Makeup,Tools,89000,184
+PRD00671,Radiant Shampoo Hair Care,Haircare,25000,159
+PRD00672,Bella Body Lotion,Bodycare,75000,187
+BAD100002,,Skincare,55000,12
+PRD00674,Soft Lip Cream Matte,Makeup,45000,128
+PRD00675,Lumi Hair Serum,Haircare,250000,28
+PRD00676,Pure Blush On Powder,Makeup,65000,103
+PRD00677,Radiant Clay Mask,Skincare,150000,192
+PRD00678,Natura Sunscreen SPF 50,Skincare,45000,182
+PRD00679,Radiant Blush On Powder,Makeup,18000,199
+PRD00680,Lumi Sunscreen SPF 50,Skincare,32000,183
+PRD00681,Bella Foundation Natural,Makeup,150000,236
+PRD00682,Soft Lip Balm,Makeup,150000,179
+PRD00683,Ayu Lip Cream Matte,Makeup,32000,197
+PRD00684,Daily Mascara Waterproof,Makeup,65000,115
+PRD00685,Glow Foundation Natural,Makeup,135000,23
+PRD00686,Natura Sikat Pembersih Wajah,Tools,65000,115
+PRD00687,Glow Sponge Makeup,Tools,210000,19
+PRD00688,Ayu Sponge Makeup,Tools,18000,230
+PRD00689,Radiant Blush On Powder,Makeup,45000,204
+PRD00690,Natura Lip Balm,Makeup,210000,146
+PRD00691,Fresh Micellar Water,Skincare,210000,65
+PRD00692,Soft Toner Hydrating,Skincare,45000,208
+PRD00693,Lumi Toner Hydrating,Skincare,210000,219
+PRD00694,Lumi Micellar Water,Skincare,45000,119
+PRD00695,Fresh Clay Mask,Skincare,89000,186
+PRD00696,Fresh Foundation Natural,Makeup,210000,223
+PRD00697,Natura Blush On Powder,Makeup,65000,143
+PRD00698,Fresh Lip Balm,Makeup,45000,116
+PRD00699,Daily Hair Serum,Haircare,65000,115
+PRD00700,Glow Sikat Pembersih Wajah,Tools,250000,0
+PRD00701,Radiant Hair Serum,Haircare,25000,165
+PRD00702,Daily Lip Cream Matte,Makeup,45000,103
+PRD00703,Radiant Conditioner Repair,Haircare,25000,226
+PRD00704,Radiant Makeup Remover,Makeup,25000,47
+PRD00705,Ayu Micellar Water,Skincare,45000,190
+PRD00706,Lumi Mascara Waterproof,Makeup,250000,201
+PRD00707,Fresh Body Scrub,Bodycare,65000,16
+PRD00708,Pure Lip Balm,Makeup,32000,248
+PRD00709,Fresh Toner Hydrating,Skincare,32000,14
+PRD00710,Lumi Toner Hydrating,Skincare,45000,22
+PRD00711,Soft Compact Powder,Makeup,32000,42
+PRD00712,Soft Conditioner Repair,Haircare,89000,86
+PRD00713,Radiant Mascara Waterproof,Makeup,65000,126
+PRD00714,Soft Serum Vitamin C,Skincare,210000,241
+PRD00715,Ayu Eyeshadow Palette,Makeup,75000,193
+PRD00716,Ayu Shampoo Hair Care,Haircare,18000,114
+PRD00717,Glow Micellar Water,Skincare,65000,186
+PRD00718,Fresh Conditioner Repair,Haircare,210000,161
+PRD00719,Soft Body Lotion,Bodycare,45000,2
+PRD00720,Lumi Lip Balm,Makeup,210000,171
+PRD00721,Bella Sponge Makeup,Tools,45000,170
+PRD00722,Fresh Body Scrub,Bodycare,89000,77
+PRD00723,Bella Sponge Makeup,Tools,32000,69
+PRD00724,Ayu Clay Mask,Skincare,150000,9
+PRD00725,Natura Foundation Natural,Makeup,250000,77
+PRD00726,Soft Hair Serum,Haircare,210000,155
+PRD00727,Ayu Body Scrub,Bodycare,75000,97
+PRD00728,Glow Hair Serum,Haircare,18000,127
+PRD00729,Lumi Conditioner Repair,Haircare,65000,45
+PRD00730,Pure Conditioner Repair,Haircare,65000,53
+PRD00731,Glow Lip Balm,Makeup,175000,21
+PRD00732,Glow Shampoo Hair Care,Haircare,89000,186
+PRD00733,Glow Mascara Waterproof,Makeup,75000,197
+PRD00734,Pure Sheet Mask,Skincare,110000,180
+PRD00735,Pure Mascara Waterproof,Makeup,32000,38
+PRD00736,Bella Toner Hydrating,Skincare,45000,70
+PRD00737,Lumi Moisturizer Ceramide,Skincare,25000,131
+PRD00738,Lumi Eyeshadow Palette,Makeup,65000,162
+PRD00739,Glow Sikat Pembersih Wajah,Tools,210000,207
+PRD00740,Pure Eyeshadow Palette,Makeup,55000,207
+PRD00741,Pure Sikat Pembersih Wajah,Tools,65000,115
+PRD00742,Bella Mascara Waterproof,Makeup,45000,217
+PRD00743,Radiant Shampoo Hair Care,Haircare,65000,0
+PRD00744,Natura Body Lotion,Bodycare,89000,83
+PRD00745,Ayu Blush On Powder,Makeup,150000,8
+PRD00746,Ayu Body Lotion,Bodycare,210000,243
+PRD00747,Ayu Sikat Pembersih Wajah,Tools,175000,55
+PRD00748,Ayu Sheet Mask,Skincare,25000,170
+PRD00749,Glow Clay Mask,Skincare,175000,148
+PRD00750,Glow Conditioner Repair,Haircare,75000,107
+PRD00751,Pure Compact Powder,Makeup,89000,158
+PRD00752,Natura Micellar Water,Skincare,65000,2
+PRD00753,Ayu Moisturizer Ceramide,Skincare,32000,42
+PRD00754,Glow Blush On Powder,Makeup,150000,96
+PRD00755,Bella Lip Cream Matte,Makeup,65000,171
+PRD00756,Daily Foundation Natural,Makeup,135000,237
+PRD00757,Fresh Body Scrub,Bodycare,150000,58
+PRD00758,Bella Toner Hydrating,Skincare,135000,125
+PRD00759,Daily Serum Vitamin C,Skincare,150000,123
+PRD00760,Bella Makeup Remover,Makeup,25000,187
+PRD00761,Fresh Sponge Makeup,Tools,25000,0
+PRD00762,Soft Hair Serum,Haircare,45000,247
+PRD00763,Ayu Makeup Remover,Makeup,250000,129
+PRD00764,Soft Serum Vitamin C,Skincare,150000,101
+PRD00765,Lumi Makeup Remover,Makeup,89000,95
+PRD00766,Radiant Sikat Pembersih Wajah,Tools,250000,212
+PRD00767,Lumi Toner Hydrating,Skincare,135000,104
+PRD00768,Ayu Facial Wash Gentle,Skincare,135000,114
+PRD00769,Radiant Compact Powder,Makeup,55000,77
+PRD00770,Daily Eyeshadow Palette,Makeup,65000,108
+PRD00771,Ayu Lip Cream Matte,Makeup,135000,157
+PRD00772,Ayu Eyeshadow Palette,Makeup,175000,110
+PRD00773,Daily Foundation Natural,Makeup,65000,100
+PRD00774,Lumi Serum Vitamin C,Skincare,32000,57
+PRD00775,Bella Lip Cream Matte,Makeup,110000,221
+PRD00776,Radiant Facial Wash Gentle,Skincare,210000,177
+PRD00777,Natura Makeup Remover,Makeup,210000,216
+PRD00778,Natura Toner Hydrating,Skincare,18000,77
+PRD00779,Bella Hand Cream,Bodycare,32000,80
+PRD00780,Natura Makeup Remover,Makeup,32000,248
+PRD00781,Bella Clay Mask,Skincare,45000,107
+PRD00782,Bella Sponge Makeup,Tools,135000,79
+PRD00783,Natura Facial Wash Gentle,Skincare,110000,242
+PRD00784,Bella Compact Powder,Makeup,55000,193
+PRD00785,Soft Lip Balm,Makeup,18000,89
+PRD00786,Lumi Sunscreen SPF 50,Skincare,55000,193
+PRD00787,Lumi Moisturizer Ceramide,Skincare,250000,145
+PRD00788,Daily Blush On Powder,Makeup,18000,162
+PRD00789,Pure Compact Powder,Makeup,25000,109
+PRD00790,Ayu Foundation Natural,Makeup,18000,12
+PRD00791,Soft Shampoo Hair Care,Haircare,18000,176
+PRD00792,Fresh Sponge Makeup,Tools,250000,190
+PRD00793,Soft Lip Cream Matte,Makeup,89000,189
+PRD00794,Lumi Blush On Powder,Makeup,135000,66
+PRD00795,Natura Shampoo Hair Care,Haircare,150000,180
+PRD00796,Soft Mascara Waterproof,Makeup,65000,248
+PRD00797,Soft Sunscreen SPF 50,Skincare,45000,135
+PRD00798,Fresh Eyeshadow Palette,Makeup,65000,212
+PRD00799,Daily Makeup Remover,Makeup,89000,4
+PRD00800,Glow Sponge Makeup,Tools,25000,166
+PRD00801,Natura Micellar Water,Skincare,110000,221
+PRD00802,Soft Moisturizer Ceramide,Skincare,45000,36
+PRD00803,Fresh Shampoo Hair Care,Haircare,250000,45
+PRD00804,Natura Toner Hydrating,Skincare,65000,135
+PRD00805,Soft Serum Vitamin C,Skincare,135000,162
+PRD00806,Fresh Clay Mask,Skincare,250000,189
+PRD00807,Pure Body Scrub,Bodycare,175000,26
+PRD00808,Glow Moisturizer Ceramide,Skincare,210000,75
+PRD00809,Bella Clay Mask,Skincare,175000,17
+PRD00810,Ayu Sponge Makeup,Tools,175000,25
+PRD00811,Daily Micellar Water,Skincare,45000,65
+PRD00812,Radiant Blush On Powder,Makeup,210000,49
+PRD00813,Fresh Hand Cream,Bodycare,175000,85
+PRD00814,Glow Clay Mask,Skincare,18000,174
+PRD00815,Soft Eyeshadow Palette,Makeup,210000,132
+PRD00816,Natura Foundation Natural,Makeup,75000,222
+PRD00817,Pure Compact Powder,Makeup,110000,184
+PRD00818,Daily Toner Hydrating,Skincare,89000,74
+PRD00819,Natura Sunscreen SPF 50,Skincare,75000,181
+PRD00820,Radiant Facial Wash Gentle,Skincare,45000,86
+PRD00821,Radiant Micellar Water,Skincare,135000,69
+PRD00822,Lumi Micellar Water,Skincare,75000,108
+PRD00823,Daily Lip Balm,Makeup,75000,80
+PRD00824,Ayu Body Scrub,Bodycare,250000,160
+PRD00825,Radiant Toner Hydrating,Skincare,210000,69
+PRD00826,Ayu Hair Serum,Haircare,210000,29
+PRD00827,Radiant Toner Hydrating,Skincare,25000,24
+PRD00828,Soft Body Scrub,Bodycare,210000,190
+PRD00829,Fresh Lip Balm,Makeup,150000,214
+PRD00830,Glow Eyeshadow Palette,Makeup,25000,195
+PRD00831,Bella Lip Cream Matte,Makeup,65000,174
+PRD00832,Daily Sheet Mask,Skincare,135000,143
+PRD00833,Fresh Micellar Water,Skincare,25000,194
+PRD00834,Daily Clay Mask,Skincare,18000,50
+PRD00835,Daily Clay Mask,Skincare,55000,93
+PRD00836,Bella Eyeshadow Palette,Makeup,45000,161
+PRD00837,Pure Moisturizer Ceramide,Skincare,65000,178
+PRD00838,Bella Hand Cream,Bodycare,75000,171
+PRD00839,Ayu Micellar Water,Skincare,210000,1
+PRD00840,Ayu Sikat Pembersih Wajah,Tools,210000,48
+PRD00841,Lumi Compact Powder,Makeup,250000,2
+PRD00842,Daily Sheet Mask,Skincare,89000,40
+PRD00843,Glow Lip Cream Matte,Makeup,65000,219
+PRD00844,Daily Sheet Mask,Skincare,45000,243
+PRD00845,Radiant Toner Hydrating,Skincare,55000,247
+PRD00846,Natura Serum Vitamin C,Skincare,18000,70
+PRD00847,Daily Lip Balm,Makeup,150000,34
+PRD00848,Daily Compact Powder,Makeup,135000,239
+PRD00849,Soft Lip Cream Matte,Makeup,75000,150
+PRD00850,Ayu Foundation Natural,Makeup,25000,62
+PRD00851,Fresh Toner Hydrating,Skincare,250000,143
+PRD00852,Bella Makeup Remover,Makeup,210000,101
+PRD00853,Natura Lip Balm,Makeup,18000,57
+PRD00854,Pure Facial Wash Gentle,Skincare,18000,85
+PRD00855,Lumi Sheet Mask,Skincare,135000,211
+PRD00856,Daily Eyeshadow Palette,Makeup,250000,126
+PRD00857,Pure Conditioner Repair,Haircare,75000,6
+PRD00858,Lumi Sunscreen SPF 50,Skincare,45000,170
+PRD00859,Fresh Sunscreen SPF 50,Skincare,55000,31
+PRD00860,Fresh Sheet Mask,Skincare,75000,222
+PRD00861,Fresh Makeup Remover,Makeup,32000,124
+PRD00862,Radiant Body Scrub,Bodycare,250000,33
+PRD00863,Radiant Body Lotion,Bodycare,45000,139
+PRD00864,Lumi Toner Hydrating,Skincare,32000,44
+PRD00865,Bella Sponge Makeup,Tools,45000,2
+PRD00866,Soft Eyeshadow Palette,Makeup,45000,49
+PRD00867,Ayu Lip Cream Matte,Makeup,110000,45
+PRD00868,Pure Blush On Powder,Makeup,18000,6
+PRD00869,Bella Foundation Natural,Makeup,45000,91
+PRD00870,Pure Eyeshadow Palette,Makeup,75000,167
+PRD00871,Lumi Micellar Water,Skincare,175000,108
+PRD00872,Soft Eyeshadow Palette,Makeup,65000,16
+PRD00873,Pure Conditioner Repair,Haircare,150000,2
+PRD00874,Daily Foundation Natural,Makeup,75000,29
+PRD00875,Radiant Blush On Powder,Makeup,75000,249
+PRD00876,Bella Lip Balm,Makeup,18000,102
+PRD00877,Soft Hair Serum,Haircare,45000,62
+PRD00878,Pure Eyeshadow Palette,Makeup,150000,59
+PRD00879,Bella Eyeshadow Palette,Makeup,135000,63
+PRD00880,Fresh Micellar Water,Skincare,250000,230
+PRD00881,Bella Mascara Waterproof,Makeup,150000,221
+PRD00882,Soft Micellar Water,Skincare,25000,109
+PRD00883,Natura Facial Wash Gentle,Skincare,210000,86
+PRD00884,Natura Toner Hydrating,Skincare,25000,230
+PRD00885,Bella Moisturizer Ceramide,Skincare,110000,196
+PRD00886,Bella Compact Powder,Makeup,18000,13
+PRD00887,Pure Hand Cream,Bodycare,65000,48
+,Produk Tanpa Kode,Skincare,45000,10
+PRD00889,Natura Micellar Water,Skincare,250000,123
+PRD00890,Fresh Compact Powder,Makeup,135000,130
+PRD00891,Daily Lip Cream Matte,Makeup,18000,91
+PRD00892,Bella Moisturizer Ceramide,Skincare,210000,238
+PRD00893,Soft Serum Vitamin C,Skincare,250000,54
+PRD00894,Soft Foundation Natural,Makeup,135000,216
+PRD00895,Glow Conditioner Repair,Haircare,45000,96
+PRD00896,Pure Shampoo Hair Care,Haircare,75000,96
+PRD00897,Natura Sunscreen SPF 50,Skincare,45000,197
+PRD00898,Radiant Clay Mask,Skincare,175000,15
+PRD00899,Natura Mascara Waterproof,Makeup,175000,13
+PRD00900,Daily Hand Cream,Bodycare,150000,122
+PRD00901,Fresh Compact Powder,Makeup,55000,171
+PRD00902,Ayu Sunscreen SPF 50,Skincare,175000,114
+PRD00903,Natura Mascara Waterproof,Makeup,55000,65
+PRD00904,Radiant Compact Powder,Makeup,25000,160
+PRD00905,Daily Blush On Powder,Makeup,32000,51
+PRD00906,Radiant Lip Balm,Makeup,55000,95
+PRD00907,Fresh Serum Vitamin C,Skincare,32000,230
+PRD00908,Bella Facial Wash Gentle,Skincare,18000,223
+PRD00909,Radiant Conditioner Repair,Haircare,45000,111
+PRD00910,Natura Hair Serum,Haircare,25000,68
+PRD00911,Bella Body Scrub,Bodycare,32000,129
+PRD00912,Bella Serum Vitamin C,Skincare,110000,132
+PRD00913,Radiant Blush On Powder,Makeup,65000,194
+PRD00914,Glow Foundation Natural,Makeup,55000,143
+PRD00915,Soft Sunscreen SPF 50,Skincare,135000,85
+PRD00916,Radiant Sikat Pembersih Wajah,Tools,150000,161
+PRD00917,Glow Body Lotion,Bodycare,25000,194
+PRD00918,Lumi Moisturizer Ceramide,Skincare,45000,27
+PRD00919,Soft Toner Hydrating,Skincare,89000,139
+PRD00920,Glow Hair Serum,Haircare,75000,38
+PRD00921,Radiant Eyeshadow Palette,Makeup,45000,41
+PRD00922,Lumi Toner Hydrating,Skincare,135000,1
+PRD00923,Pure Sponge Makeup,Tools,175000,17
+PRD00924,Fresh Foundation Natural,Makeup,89000,241
+PRD00925,Radiant Serum Vitamin C,Skincare,175000,240
+PRD00926,Lumi Eyeshadow Palette,Makeup,75000,137
+PRD00927,Soft Shampoo Hair Care,Haircare,150000,210
+PRD00928,Glow Makeup Remover,Makeup,55000,158
+PRD00929,Daily Blush On Powder,Makeup,25000,97
+PRD00930,Glow Foundation Natural,Makeup,110000,55
+PRD00931,Bella Hand Cream,Bodycare,25000,56
+PRD00932,Daily Conditioner Repair,Haircare,45000,106
+PRD00933,Fresh Facial Wash Gentle,Skincare,18000,188
+PRD00934,Glow Clay Mask,Skincare,250000,161
+PRD00935,Radiant Moisturizer Ceramide,Skincare,55000,13
+PRD00936,Glow Body Scrub,Bodycare,89000,87
+PRD00937,Glow Toner Hydrating,Skincare,210000,153
+PRD00938,Glow Makeup Remover,Makeup,110000,90
+PRD00939,Bella Eyeshadow Palette,Makeup,175000,247
+PRD00940,Bella Body Scrub,Bodycare,210000,1
+PRD00941,Fresh Body Scrub,Bodycare,250000,71
+PRD00942,Soft Body Lotion,Bodycare,55000,89
+PRD00943,Natura Facial Wash Gentle,Skincare,32000,214
+PRD00944,Daily Eyeshadow Palette,Makeup,25000,222
+PRD00945,Bella Compact Powder,Makeup,75000,125
+PRD00946,Soft Body Scrub,Bodycare,65000,167
+PRD00947,Pure Toner Hydrating,Skincare,65000,12
+PRD00948,Lumi Sikat Pembersih Wajah,Tools,150000,109
+PRD00949,Glow Blush On Powder,Makeup,25000,168
+PRD00950,Pure Mascara Waterproof,Makeup,110000,19
+PRD00951,Natura Eyeshadow Palette,Makeup,25000,192
+PRD00952,Soft Body Lotion,Bodycare,150000,30
+PRD00953,Pure Body Lotion,Bodycare,110000,238
+PRD00954,Ayu Conditioner Repair,Haircare,175000,135
+PRD00955,Bella Sponge Makeup,Tools,55000,109
+PRD00956,Fresh Sikat Pembersih Wajah,Tools,89000,82
+PRD00957,Daily Mascara Waterproof,Makeup,150000,108
+PRD00958,Glow Moisturizer Ceramide,Skincare,65000,154
+PRD00959,Soft Sheet Mask,Skincare,210000,91
+PRD00960,Ayu Lip Balm,Makeup,89000,46
+PRD00961,Lumi Shampoo Hair Care,Haircare,110000,226
+PRD00962,Glow Clay Mask,Skincare,210000,145
+PRD00963,Daily Sheet Mask,Skincare,65000,149
+PRD00964,Lumi Mascara Waterproof,Makeup,250000,118
+PRD00965,Fresh Moisturizer Ceramide,Skincare,55000,249
+PRD00966,Fresh Sheet Mask,Skincare,135000,149
+PRD00967,Ayu Lip Cream Matte,Makeup,150000,239
+PRD00968,Fresh Serum Vitamin C,Skincare,89000,1
+PRD00969,Pure Facial Wash Gentle,Skincare,135000,26
+PRD00970,Ayu Micellar Water,Skincare,65000,184
+PRD00971,Bella Facial Wash Gentle,Skincare,65000,203
+PRD00972,Soft Serum Vitamin C,Skincare,210000,141
+PRD00973,Pure Serum Vitamin C,Skincare,32000,79
+PRD00974,Radiant Sheet Mask,Skincare,25000,2
+PRD00975,Radiant Lip Balm,Makeup,65000,221
+PRD00976,Soft Conditioner Repair,Haircare,210000,162
+PRD00977,Daily Moisturizer Ceramide,Skincare,175000,170
+PRD00978,Daily Moisturizer Ceramide,Skincare,25000,77
+PRD00979,Daily Compact Powder,Makeup,175000,130
+PRD00980,Daily Sunscreen SPF 50,Skincare,45000,123
+PRD00981,Radiant Sponge Makeup,Tools,150000,69
+PRD00982,Glow Lip Balm,Makeup,150000,224
+PRD00983,Soft Moisturizer Ceramide,Skincare,250000,183
+PRD00984,Radiant Serum Vitamin C,Skincare,45000,199
+PRD00985,Bella Micellar Water,Skincare,135000,153
+PRD00986,Bella Serum Vitamin C,Skincare,110000,87
+PRD00987,Fresh Eyeshadow Palette,Makeup,250000,51
+PRD00988,Radiant Toner Hydrating,Skincare,45000,236
+PRD00989,Natura Shampoo Hair Care,Haircare,175000,107
+PRD00990,Fresh Sunscreen SPF 50,Skincare,65000,81
+PRD00991,Fresh Micellar Water,Skincare,18000,122
+PRD00992,Natura Serum Vitamin C,Skincare,45000,143
+PRD00993,Daily Hand Cream,Bodycare,45000,38
+PRD00994,Lumi Lip Cream Matte,Makeup,32000,204
+PRD00995,Pure Makeup Remover,Makeup,45000,83
+PRD00996,Glow Mascara Waterproof,Makeup,25000,66
+PRD00997,Soft Mascara Waterproof,Makeup,18000,112
+PRD00998,Natura Serum Vitamin C,Skincare,250000,201
+PRD00999,Ayu Hair Serum,Haircare,32000,217
+PRD01000,Pure Conditioner Repair,Haircare,18000,160

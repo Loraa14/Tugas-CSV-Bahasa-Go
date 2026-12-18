@@ -1,0 +1,70 @@
+2026/12/11 22:00:09 Baris 2 duplikat database: PRD001
+2026/12/11 22:00:09 Baris 3 duplikat database: PRD002
+2026/12/11 22:00:09 Baris 4 duplikat database: PRD003
+2026/12/11 22:00:09 Baris 5 duplikat database: PRD004
+2026/12/11 22:00:09 Baris 6 duplikat database: PRD005
+2026/12/11 22:00:09 Baris 7 duplikat database: PRD006
+2026/12/11 22:00:09 Baris 8 duplikat database: PRD007
+2026/12/11 22:00:09 Baris 9 duplikat database: PRD008
+2026/12/11 22:00:09 Baris 10 duplikat database: PRD009
+2026/12/11 22:00:09 Baris 11 ditolak: kode produk kosong
+2026/12/11 22:00:09 Baris 12 ditolak: harga harus lebih dari 0
+2026/12/11 22:08:17 Baris 2 duplikat database: PRD001
+2026/12/11 22:08:17 Baris 3 duplikat database: PRD002
+2026/12/11 22:08:17 Baris 4 duplikat database: PRD003
+2026/12/11 22:08:17 Baris 5 duplikat database: PRD004
+2026/12/11 22:08:17 Baris 6 duplikat database: PRD005
+2026/12/11 22:08:17 Baris 7 duplikat database: PRD006
+2026/12/11 22:08:17 Baris 8 duplikat database: PRD007
+2026/12/11 22:08:17 Baris 9 duplikat database: PRD008
+2026/12/11 22:08:17 Baris 10 duplikat database: PRD009
+2026/12/11 22:08:17 Baris 11 ditolak: kode produk kosong
+2026/12/11 22:08:17 Baris 12 ditolak: harga harus lebih dari 0
+2026/12/18 20:19:51 Baris 2 duplikat database: PRD001
+2026/12/18 20:19:51 Baris 3 duplikat database: PRD002
+2026/12/18 20:19:51 Baris 4 duplikat database: PRD003
+2026/12/18 20:19:51 Baris 5 duplikat database: PRD004
+2026/12/18 20:19:51 Baris 6 duplikat database: PRD005
+2026/12/18 20:19:51 Baris 7 duplikat database: PRD006
+2026/12/18 20:19:51 Baris 8 duplikat database: PRD007
+2026/12/18 20:19:51 Baris 9 duplikat database: PRD008
+2026/12/18 20:19:51 Baris 10 duplikat database: PRD009
+2026/12/18 20:19:51 Baris 11 ditolak: kode produk kosong
+2026/12/18 20:19:51 Baris 12 ditolak: harga harus lebih dari 0
+2026/12/18 20:19:51 Baris 13 duplikat database: PRD010
+2026/12/18 20:19:51 Baris 14 duplikat database: PRD011
+2026/12/18 20:27:24 Baris 2 duplikat database: PRD001
+2026/12/18 20:27:24 Baris 3 duplikat database: PRD002
+2026/12/18 20:27:24 Baris 4 duplikat database: PRD003
+2026/12/18 20:27:24 Baris 5 duplikat database: PRD004
+2026/12/18 20:27:24 Baris 6 duplikat database: PRD005
+2026/12/18 20:27:24 Baris 7 duplikat database: PRD006
+2026/12/18 20:27:24 Baris 8 duplikat database: PRD007
+2026/12/18 20:27:24 Baris 9 duplikat database: PRD008
+2026/12/18 20:27:24 Baris 10 duplikat database: PRD009
+2026/12/18 20:27:24 Baris 11 ditolak: kode produk kosong
+2026/12/18 20:27:24 Baris 12 ditolak: harga harus lebih dari 0
+2026/12/18 20:27:24 Baris 13 duplikat database: PRD010
+2026/12/18 20:27:24 Baris 14 duplikat database: PRD011
+2026/12/18 20:36:17 Baris 11 ditolak: kode produk kosong
+2026/12/18 20:36:17 Baris 12 ditolak: harga harus lebih dari 0
+2026/12/18 21:20:33 Baris 29 duplikat: PRD00002
+2026/12/18 21:20:33 Baris 37 duplikat: PRD00001
+2026/12/18 21:20:33 Baris 44 ditolak: stok harus bilangan bulat minimal 0
+2026/12/18 21:20:33 Baris 86 ditolak: stok harus bilangan bulat minimal 0
+2026/12/18 21:20:34 Baris 303 ditolak: harga harus lebih dari 0
+2026/12/18 21:20:34 Baris 372 ditolak: harga harus lebih dari 0
+2026/12/18 21:20:35 Baris 589 ditolak: harga harus lebih dari 0
+2026/12/18 21:20:35 Baris 662 ditolak: kategori kosong
+2026/12/18 21:20:35 Baris 674 ditolak: nama produk kosong
+2026/12/18 21:20:36 Baris 889 ditolak: kode produk kosong
+2026/12/18 21:24:15 Baris 76 duplikat: PRD00002
+2026/12/18 21:24:19 Baris 1562 duplikat: PRD00001
+2026/12/18 21:24:23 Baris 2815 ditolak: stok harus bilangan bulat minimal 0
+2026/12/18 21:24:24 Baris 3052 ditolak: stok harus bilangan bulat minimal 0
+2026/12/18 21:24:25 Baris 3359 ditolak: harga harus lebih dari 0
+2026/12/18 21:24:26 Baris 3689 ditolak: harga harus lebih dari 0
+2026/12/18 21:24:29 Baris 4694 ditolak: harga harus lebih dari 0
+2026/12/18 21:24:31 Baris 5578 ditolak: kategori kosong
+2026/12/18 21:24:40 Baris 8682 ditolak: nama produk kosong
+2026/12/18 21:24:43 Baris 9896 ditolak: kode produk kosong
